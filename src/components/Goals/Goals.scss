@@ -1,0 +1,104 @@
+.goals{
+  margin-top: var(--margin-main-lg);
+  background: url("/background/goals-bcg.png") no-repeat bottom center;
+  background-size: cover;
+  padding: 6rem 0;
+  border-radius: 20px;
+
+  @media (max-width: 992px) {
+    background: none;
+    margin-top: var(--margin-main-md);
+  }
+  @media (max-width: 480px) {
+    margin-top: var(--margin-main-xs);
+  }
+
+  &__card{
+    padding: 3rem;
+    border-radius: 20px;
+    background: transparent;
+    border: 3px solid var(--color-primary);
+
+    @media (max-width: 767px) {
+      padding: 3rem 2.5rem;
+    }
+
+    @media (max-width: 480px) {
+      padding: 2.5rem 2rem;
+    }
+  }
+
+  &__title {
+    font-size: 1.65rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    font-family: var(--font-montserrat);
+
+    @media (max-width: 1024px) {
+      font-size: 1.55rem;
+    }
+    @media (max-width: 992px) {
+      font-size: 1.50rem;
+    }
+    @media (max-width: 480px) {
+      font-size: 1.45rem;
+    }
+  }
+
+  &__text {
+    font-size: 1.45rem;
+    font-weight: 400;
+    color: var(--color-black);
+    padding-bottom: 2rem;
+    font-family: var(--font-montserrat);
+
+    span{
+      font-weight: 700;
+    }
+
+    @media (max-width: 1024px) {
+      font-size: 1.3rem;
+    }
+
+    @media (max-width: 768px) {
+      font-size: 1.45rem;
+    }
+    @media (max-width: 480px) {
+      font-size: 1.3rem;
+    }
+
+  }
+
+  &__img {
+    object-fit: cover;
+  }
+
+  &__description{
+    font-size: 1.45rem;
+    font-weight: 400;
+    color: var(--color-black);
+    padding: 0 8rem;
+
+    @media (max-width: 1024px) {
+      font-size: 1.3rem;
+    }
+
+    @media (max-width: 768px) {
+      font-size: 1.45rem;
+    }
+    @media (max-width: 768px) {
+      font-size: 1.3rem;
+      padding: 0 6.5rem;
+    }
+
+    @media (max-width: 480px) {
+      padding: 0 2.3rem;
+    }
+  }
+}
+
+@media (max-width: 767px) {
+ .goals__icon{
+   display: none;
+ }
+}

@@ -1,0 +1,128 @@
+.zones{
+  margin-top: var(--margin-main-lg);
+  background: url("/background/zones.png") no-repeat top center;
+  background-size: cover;
+  padding: 6rem 4rem;
+  border-radius: 20px;
+
+  @media (max-width: 992px) {
+    margin-top: var(--margin-main-md);
+  }
+
+  @media (max-width: 767px) {
+    padding: 6rem 0;
+  }
+
+  @media (max-width: 480px) {
+    margin-top: var(--margin-main-xs);
+    padding: 2rem 0;
+  }
+
+  &__wrapper{
+    border: 3px solid var(--color-primary);
+    border-radius: 20px;
+    padding: 3rem;
+    
+    @media (max-width: 480px) {
+      padding: 2rem;
+    }
+  }
+
+  @media (max-width: 767px) {
+    background: none;
+  }
+
+  &__title{
+    font-size: 1.75rem;
+    font-weight: 800;
+    margin-bottom: 2rem;
+    font-family: var(--font-montserrat);
+
+    @media (max-width: 1024px) {
+      font-size: 1.65rem;
+    }
+    @media (max-width: 992px) {
+      font-size: 1.55rem;
+    }
+    @media (max-width: 480px) {
+      font-size: 1.45rem;
+    }
+  }
+
+  &__text{
+    font-size: 1.45rem;
+    font-weight: 400;
+    color: var(--color-black);
+    padding-bottom: 2rem;
+    font-family: var(--font-montserrat);
+
+    list-style-type: disc;
+    padding-left: 1.5rem;
+
+    li::marker {
+      font-size: 0.6em;
+    }
+
+    span{
+      font-weight: 700;
+    }
+
+    @media (max-width: 1024px) {
+      font-size: 1.3rem;
+    }
+
+    @media (max-width: 768px) {
+      font-size: 1.45rem;
+    }
+    @media (max-width: 480px) {
+      font-size: 1.3rem;
+    }
+  }
+
+  &__text-bold{
+    font-weight: 700;
+    padding: 0;
+  }
+
+  &__img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  &__col-img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  &__description{
+    font-size: 1.45rem;
+    font-weight: 400;
+    color: var(--color-black);
+    padding: 0 8rem;
+    font-family: var(--font-montserrat);
+
+    @media (max-width: 1024px) {
+      font-size: 1.3rem;
+    }
+
+    @media (max-width: 768px) {
+      font-size: 1.45rem;
+    }
+    @media (max-width: 768px) {
+      font-size: 1.3rem;
+      padding: 0 6.5rem;
+    }
+
+    @media (max-width: 480px) {
+      padding: 0 2.3rem;
+    }
+  }
+
+}
+
+@media (max-width: 767px) {
+  .goals__icon{
+    display: none;
+  }
+}

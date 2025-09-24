@@ -1,0 +1,193 @@
+.team{
+  margin-top: var(--margin-main-lg);
+
+  @media (max-width: 992px) {
+    margin-top: var(--margin-main-md);
+  }
+
+  @media (max-width: 480px) {
+    margin-top: var(--margin-main-sm);
+  }
+
+
+  &__cover{
+    background: url("/background/team-bcg.png") no-repeat bottom center;
+    background-size: cover;
+    padding: 4rem 0;
+    border-radius: 20px;
+
+    @media (max-width: 767px) {
+      background: none;
+      padding: 0;
+    }
+  }
+
+  &__title {
+    font-family: var(--font-unbounded);
+    font-size: 3.5rem;
+    color: var(--color-black);
+    text-transform: uppercase;
+    font-weight: 500;
+
+    @media (max-width: 767px) {
+      font-size: 3rem;
+    }
+    @media (max-width: 480px) {
+      font-size: 2.6rem;
+    }
+  }
+
+  &__subtitle {
+    font-family: var(--font-unbounded-light);
+    font-size: 2.7rem;
+    color: var(--color-primary);
+    margin-bottom: 5rem;
+    text-transform: uppercase;
+
+    @media (max-width: 767px) {
+      margin-bottom: 5rem;
+      font-size: 2.4rem;
+    }
+    @media (max-width: 480px) {
+      margin-bottom: 2rem;
+      font-size: 1.8rem;
+    }
+  }
+
+  &__text{
+    font-size: 1.45rem;
+    font-weight: 400;
+    color: var(--color-black);
+    padding-bottom: 2rem;
+    font-family: var(--font-montserrat);
+    text-align: left;
+
+    list-style-type: disc;
+    padding-left: 1.5rem;
+
+    li::marker {
+      font-size: 0.6em;
+    }
+
+    span{
+      font-weight: 700;
+    }
+
+    @media (max-width: 1024px) {
+      font-size: 1.3rem;
+    }
+
+    @media (max-width: 768px) {
+      font-size: 1.45rem;
+    }
+    @media (max-width: 480px) {
+      font-size: 1.3rem;
+    }
+  }
+
+  &__card{
+    background: transparent;
+    border: 3px solid var(--color-primary);
+    border-radius: 20px;
+    padding: 3rem;
+  }
+
+  &__name{
+    font-size: 1.75rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    font-family: var(--font-montserrat);
+
+    @media (max-width: 1024px) {
+      font-size: 1.65rem;
+    }
+    @media (max-width: 992px) {
+      font-size: 1.55rem;
+    }
+    @media (max-width: 480px) {
+      font-size: 1.45rem;
+    }
+  }
+
+  &__text{
+    font-size: 1.45rem;
+    font-weight: 400;
+    color: var(--color-black);
+    padding: 0 0 3rem 0;
+    font-family: var(--font-montserrat);
+
+    list-style-type: disc;
+
+    li::marker {
+      font-size: 0.6em;
+    }
+
+    span{
+      font-weight: 800;
+    }
+
+
+    @media (max-width: 1024px) {
+      font-size: 1.3rem;
+    }
+
+    @media (max-width: 767px) {
+      font-size: 1.45rem;
+      padding: 0 0 2.5rem 0;
+
+      &-first{
+        padding: 3rem 0 0 0;
+      }
+    }
+    @media (max-width: 480px) {
+      font-size: 1.3rem;
+      padding: 0 0 1.5rem 0;
+    }
+  }
+
+  &__logo{
+    height: 60px;
+    min-width: 60px;
+    object-fit: contain;
+    padding: 0 1rem;
+
+    @media (max-width: 992px) {
+      height: 50px;
+      min-width: 50px;
+    }
+
+    @media (max-width: 767px) {
+      height: 40px;
+      min-width: 40px;
+    }
+    @media (max-width: 480px) {
+      height: 30px;
+      min-width: 30px;
+    }
+  }
+
+
+  &__card-bottom{
+    margin-top: 3rem;
+    background: transparent;
+    border: 3px solid var(--color-primary);
+    border-radius: 20px;
+    padding: 6rem 5rem;
+
+    @media (max-width: 992px) {
+      padding: 4rem;
+    }
+    @media (max-width: 768px) {
+      padding: 3.5rem;
+    }
+    @media (max-width: 480px) {
+      padding: 4rem 3rem;
+    }
+  }
+}
+
+@media (max-width: 767px) {
+  .team__icon{
+    display: none;
+  }
+}

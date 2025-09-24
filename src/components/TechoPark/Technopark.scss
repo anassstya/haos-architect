@@ -1,0 +1,87 @@
+.technopark{
+  margin-top: var(--margin-main-lg);
+  background: url("/background/technopark.png") no-repeat top center;
+  background-size: cover;
+  padding: 6rem;
+  border-radius: 20px;
+
+  @media (max-width: 992px) {
+    margin-top: var(--margin-main-md);
+  }
+
+  @media (max-width: 767px) {
+    margin-top: var(--margin-main-sm);
+    padding: 6rem 4rem;
+    background: url("/background/technopark-mobile.png") no-repeat top center;
+    background-size: cover;
+  }
+
+  @media (max-width: 480px) {
+    padding: 6rem 3rem;
+  }
+
+  &__title{
+    color: var(--color-primary);
+    font-family: var(--font-montserrat);
+    font-weight: 700;
+    font-size: 1.8rem;
+
+    display: block;
+
+    &-mobile{
+      display: none;
+      border-radius: 20px;
+      color: var(--color-primary);
+      font-family: var(--font-montserrat);
+      font-weight: 700;
+
+      @media (max-width: 767px) {
+        display: block;
+      }
+    }
+
+    @media (max-width: 767px) {
+      font-size: 1.7rem;
+      display: none;
+    }
+
+    @media (max-width: 480px) {
+      font-size: 1.45rem;
+    }
+  }
+
+  &__text{
+    color: var(--color-primary);
+    font-family: var(--font-montserrat);
+    font-size: 1.45rem;
+    padding: 3rem 0;
+
+    @media (max-width: 767px) {
+      width: 100% !important;
+    }
+
+    @media (max-width: 480px) {
+      font-size: 1.35rem;
+    }
+  }
+
+  &__img{
+    display: block;
+    width: 100%;
+
+    @media (max-width: 767px) {
+      display: none;
+    }
+
+    &-mobile{
+      width: 100%;
+      display: none;
+      border-radius: 20px;
+      margin-top: 4rem;
+
+      @media (max-width: 767px) {
+        display: block;
+      }
+    }
+  }
+}

@@ -1,0 +1,98 @@
+.navbar {
+  background-color: var(--color-primary) !important;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  min-height: 50px;
+  z-index: 999;
+
+  &__container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+  }
+
+  &__brand{
+    font-family: var(--font-unbounded);
+    font-weight: bold;
+    text-transform: uppercase;
+    color: var(--color-primary-light);
+    text-decoration: none;
+    font-size: 1.5rem;
+
+    &:hover {
+      color: var(--color-hover) !important;
+    }
+    
+    @media (max-width: 767px) {
+      padding-left: 1rem;
+    }
+  }
+
+  &__toggle {
+    border: none;
+    color: var(--color-primary-light);
+  }
+
+  &__menu{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    width: 100%;
+  }
+
+  &__link{
+    font-family: var(--font-montserrat);
+    font-weight: bold;
+    color: var(--color-primary-light);
+    text-decoration: none !important;
+    font-size: 1rem;
+
+    &:hover {
+      color: var(--color-hover) !important;
+    }
+  }
+
+  &__overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 998;
+  }
+
+  &__button{
+    background-color: #ded6d0 !important;
+    color: var(--color-primary) !important;
+    font-family: var(--font-montserrat);
+    font-weight: bold;
+    border-radius: 50px;
+    padding: 0.4rem 1.2rem;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 1rem !important;
+    border: none;
+
+    &:hover {
+      background-color: var(--color-hover) !important;
+    }
+
+    @media (max-width: 991px) {
+      display: none;
+    }
+
+
+    &--mobile{
+        width: 100%;
+        justify-content: center;
+      display: none;
+
+      @media (max-width: 991px) {
+        display: inline-flex;
+        margin-top: 1rem;
+      }
+    }
+  }
+}
+
+

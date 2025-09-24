@@ -1,0 +1,135 @@
+.object{
+  margin-top: var(--margin-main-lg);
+
+
+  &__cover{
+    background: url("/background/object-bcg.png") no-repeat center bottom;
+    background-size: cover;
+    border-radius: 30px;
+    padding: 5rem;
+
+    @media(max-width: 992px){
+      margin-top: var(--margin-main-md);
+    }
+
+    @media(max-width: 767px){
+      background: url("/background/object-mobile.png") no-repeat center center;
+      background-size: cover;
+    }
+
+    @media (max-width: 480px) {
+      margin-top: var(--margin-main-xs);
+      padding: 5rem 2rem;
+    }
+  }
+
+  &__title{
+    font-family: var(--font-unbounded);
+    font-size: var(--text-title-lg);
+    color: var(--color-black);
+    text-transform: uppercase;
+    font-weight: 500;
+
+    @media (max-width: 767px) {
+      font-size: var(--text-title-sm);
+    }
+    @media (max-width: 480px) {
+      font-size: var(--text-title-xs);
+    }
+  }
+
+  &__subtitle{
+    font-family: var(--font-unbounded-light);
+    font-size: var(--text-subtitle-lg);
+    color: var(--color-primary);
+    margin-bottom: 5rem;
+    text-transform: uppercase;
+
+    @media (max-width: 767px) {
+      margin-bottom: 5rem;
+      font-size: var(--text-subtitle-sm);
+    }
+    @media (max-width: 480px) {
+      margin-bottom: 2rem;
+      font-size: var(--text-subtitle-xs);
+    }
+  }
+
+  h5{
+    font-size: 1.8rem;
+    font-family: var(--font-montserrat);
+    color: var(--color-primary);
+    width: 60%;
+    margin: 0;
+
+    @media (max-width: 992px) {
+      width: 80%;
+    }
+
+    @media (max-width: 768px) {
+      width: 100%;
+      font-size: 1.7rem;
+    }
+
+    @media (max-width: 480px) {
+      font-size: 1.5rem;
+    }
+
+    span{
+      font-weight: 600;
+    }
+  }
+
+  &__name{
+    color: var(--color-primary);
+    font-family: var(--font-montserrat);
+    font-size: 1.8rem;
+    font-weight: 700;
+    padding: 3rem 0;
+    margin: 2rem 0;
+
+    @media (max-width: 768px) {
+      font-size: 1.7rem;
+    }
+
+    @media (max-width: 480px) {
+      font-size: 1.5rem;
+    }
+  }
+
+  &__text{
+    color: var(--color-primary);
+    font-family: var(--font-montserrat);
+    font-size: 1.45rem;
+
+    @media (max-width: 767px) {
+      width: 100% !important;
+    }
+
+    @media (max-width: 480px) {
+      font-size: 1.35rem;
+    }
+  }
+
+  &__img {
+    display: block;
+    margin: 3rem auto 0;
+    width: 100%;
+    height: auto;
+
+    @media (max-width: 767px) {
+      display: none;
+    }
+  }
+
+  &__img-mobile{
+    margin: 3rem auto 0;
+    width: 100%;
+
+    @media (min-width: 768px) {
+      display: none;
+    }
+  }
+
+}
+
